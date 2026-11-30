@@ -12,7 +12,8 @@ TikTok: https://www.tiktok.com/@sanad.byt3alam.ai
 - [Power cut skit](https://github.com/sanad-byt3alam/power-cut-skit): 494 views
 - [What if an AI took Egyptian literally?](https://github.com/sanad-byt3alam/ai-takes-egyptian-literally): 401 views
 - [The anything menu](https://github.com/sanad-byt3alam/the-anything-menu): 311 views
-- [Egyptian mom dictionary](https://github.com/sanad-byt3alam/egyptian-mom-dictionary): newest
+- [Mom calls reel](https://github.com/sanad-byt3alam/mom-calls-reel): newest
+- [Egyptian mom dictionary](https://github.com/sanad-byt3alam/egyptian-mom-dictionary)
 - [Bargaining skit](https://github.com/sanad-byt3alam/bargaining-skit)
 - [Prepaid gas card skit](https://github.com/sanad-byt3alam/gas-card-skit)
 - [Hotspot skit](https://github.com/sanad-byt3alam/hotspot-skit-albaqa-khelset)
