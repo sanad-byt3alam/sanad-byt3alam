@@ -12,7 +12,8 @@ TikTok: https://www.tiktok.com/@sanad.byt3alam.ai
 - [Power cut skit](https://github.com/sanad-byt3alam/power-cut-skit): 494 views
 - [What if an AI took Egyptian literally?](https://github.com/sanad-byt3alam/ai-takes-egyptian-literally): 401 views
 - [The anything menu](https://github.com/sanad-byt3alam/the-anything-menu): 311 views
-- [Fava beans breakfast skit](https://github.com/sanad-byt3alam/fava-beans-breakfast-skit): newest
+- [Tasbeeh counter](https://github.com/sanad-byt3alam/tasbeeh-dhikr-counter): newest
+- [Fava beans breakfast skit](https://github.com/sanad-byt3alam/fava-beans-breakfast-skit)
 - [Barber skit](https://github.com/sanad-byt3alam/barber-skit)
 - [Cold season skit](https://github.com/sanad-byt3alam/cold-season-skit)
 - [Internet dictionary v3](https://github.com/sanad-byt3alam/internet-dictionary-v3)
