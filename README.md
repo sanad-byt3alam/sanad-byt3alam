@@ -13,7 +13,8 @@ TikTok: https://www.tiktok.com/@sanad.byt3alam.ai
 - [Power cut skit](https://github.com/sanad-byt3alam/power-cut-skit): 494 views
 - [What if an AI took Egyptian literally?](https://github.com/sanad-byt3alam/ai-takes-egyptian-literally): 401 views
 - [The anything menu](https://github.com/sanad-byt3alam/the-anything-menu): 311 views
-- [Collecting the fare](https://github.com/sanad-byt3alam/collect-the-fare-skit): newest
+- [Just a little shorter](https://github.com/sanad-byt3alam/barber-shorter-skit): newest
+- [Collecting the fare](https://github.com/sanad-byt3alam/collect-the-fare-skit)
 - [The doorman knows everything](https://github.com/sanad-byt3alam/doorman-knows-skit)
 - [Family group voice notes](https://github.com/sanad-byt3alam/family-voice-notes-skit)
 - [Pass it, driver](https://github.com/sanad-byt3alam/microbus-pass-it-skit)
